@@ -128,6 +128,46 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    /* ==================== 5.5. SLIDER DE PRESENTACIÓN ==================== */
+    function initPresentationSlider() {
+        const slider = document.getElementById('presentationSlider');
+        if (!slider) return;
+
+        const slides = slider.querySelectorAll('.slide');
+        const dots = slider.querySelectorAll('.slider-dot');
+        const prevBtn = slider.querySelector('.slider-btn.prev');
+        const nextBtn = slider.querySelector('.slider-btn.next');
+        let currentIndex = 0;
+
+        function updateSlider(index) {
+            currentIndex = (index + slides.length) % slides.length;
+            const offset = currentIndex * 100;
+            slider.querySelector('.slides').style.transform = `translateX(-${offset}%)`;
+            slides.forEach((slide, i) => slide.classList.toggle('active', i === currentIndex));
+            dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+        }
+
+        prevBtn.addEventListener('click', () => updateSlider(currentIndex - 1));
+        nextBtn.addEventListener('click', () => updateSlider(currentIndex + 1));
+
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const target = Number(dot.getAttribute('data-slide-to'));
+                updateSlider(target);
+            });
+        });
+
+        slider.addEventListener('keydown', (event) => {
+            if (event.key === 'ArrowRight') nextBtn.click();
+            if (event.key === 'ArrowLeft') prevBtn.click();
+        });
+
+        slider.setAttribute('tabindex', '0');
+        updateSlider(currentIndex);
+    }
+
+    initPresentationSlider();
+
     /* ==================== 6. FONDO DE PARTÍCULAS (CANVAS) ==================== */
     const canvas = document.getElementById('particulasCanvas');
     const ctx = canvas.getContext('2d');
