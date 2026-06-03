@@ -137,18 +137,51 @@ document.addEventListener('DOMContentLoaded', () => {
         const dots = slider.querySelectorAll('.slider-dot');
         const prevBtn = slider.querySelector('.slider-btn.prev');
         const nextBtn = slider.querySelector('.slider-btn.next');
+        const slidesContainer = slider.querySelector('.slides');
         let currentIndex = 0;
+        let isAnimating = false;
 
         function updateSlider(index) {
-            currentIndex = (index + slides.length) % slides.length;
-            const offset = currentIndex * 100;
-            slider.querySelector('.slides').style.transform = `translateX(-${offset}%)`;
-            slides.forEach((slide, i) => slide.classList.toggle('active', i === currentIndex));
-            dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+            if (isAnimating) return;
+            isAnimating = true;
+
+            const newIndex = (index + slides.length) % slides.length;
+            const direction = newIndex > currentIndex ? 1 : -1;
+            
+            // Remove active class from all slides and add prev class
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (direction > 0) {
+                    slide.classList.remove('prev');
+                } else {
+                    if (i === currentIndex) slide.classList.add('prev');
+                }
+            });
+
+            // Update current index
+            currentIndex = newIndex;
+
+            // Add active class to new current slide
+            slides[currentIndex].classList.add('active');
+
+            // Update dots
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === currentIndex);
+            });
+
+            setTimeout(() => {
+                isAnimating = false;
+            }, 700);
         }
 
-        prevBtn.addEventListener('click', () => updateSlider(currentIndex - 1));
-        nextBtn.addEventListener('click', () => updateSlider(currentIndex + 1));
+        // Event listeners
+        prevBtn.addEventListener('click', () => {
+            updateSlider(currentIndex - 1);
+        });
+        
+        nextBtn.addEventListener('click', () => {
+            updateSlider(currentIndex + 1);
+        });
 
         dots.forEach(dot => {
             dot.addEventListener('click', () => {
@@ -157,13 +190,25 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
+        // Keyboard navigation
         slider.addEventListener('keydown', (event) => {
             if (event.key === 'ArrowRight') nextBtn.click();
             if (event.key === 'ArrowLeft') prevBtn.click();
         });
 
+        // Touch support
+        let touchStartX = 0;
+        slider.addEventListener('touchstart', (e) => {
+            touchStartX = e.touches[0].clientX;
+        });
+        slider.addEventListener('touchend', (e) => {
+            const touchEndX = e.changedTouches[0].clientX;
+            if (touchStartX - touchEndX > 50) nextBtn.click();
+            if (touchEndX - touchStartX > 50) prevBtn.click();
+        });
+
         slider.setAttribute('tabindex', '0');
-        updateSlider(currentIndex);
+        slides[0].classList.add('active');
     }
 
     initPresentationSlider();
