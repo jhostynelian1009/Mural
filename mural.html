@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Día Mundial del Medio Ambiente 2026 | Tecnologías Emergentes para los ODS</title>
+    <!-- Font Awesome 6 para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- ==================== CANVAS DE PARTÍCULAS (FONDO ANIMADO) ==================== -->
+    <canvas id="particulasCanvas"></canvas>
+
+    <!-- ==================== BARRA DE NAVEGACIÓN STICKY ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <i class="fa-solid fa-leaf"></i> EcoTec ODS
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#ods" class="nav-link">ODS</a></li>
+                <li><a href="#tecnologias" class="nav-link">Tecnologías</a></li>
+                <li><a href="#aplicaciones" class="nav-link">Aplicaciones</a></li>
+                <li><a href="#ods-relacionados" class="nav-link">ODS Clave</a></li>
+                <li><a href="#estadisticas" class="nav-link">Estadísticas</a></li>
+                <li><a href="#timeline" class="nav-link">Línea 2030</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#conclusion" class="nav-link">Conclusión</a></li>
+            </ul>
+            <div class="nav-actions">
+                <!-- Botón de modo oscuro/claro -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar modo oscuro/claro"
+                    title="Modo oscuro / claro">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+                <!-- Hamburguesa para móvil -->
+                <button class="hamburger" id="hamburger" aria-label="Menú de navegación">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== 1. HERO CON PARALLAX ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">Exposición Académica 2026</span>
+            <h1 class="hero-title">
+                Tecnologías Emergentes para<br>
+                <span class="gradient-text">Alcanzar los ODS</span>
+            </h1>
+            <p class="hero-subtitle">
+                Innovación tecnológica al servicio del desarrollo sostenible y la protección
+                de nuestro planeta. Descubre cómo la inteligencia artificial, el IoT y más
+                están transformando el futuro ambiental.
+            </p>
+            <div class="hero-buttons">
+                <a href="#ods" class="btn btn-primary">
+                    <i class="fa-solid fa-rocket"></i> Explorar Contenido
+                </a>
+                <a href="#estadisticas" class="btn btn-outline">
+                    <i class="fa-solid fa-chart-line"></i> Ver Estadísticas
+                </a>
+            </div>
+            <!-- Indicador de scroll -->
+            <div class="scroll-indicator">
+                <span>Desliza para descubrir</span>
+                <i class="fa-solid fa-chevron-down bounce"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2. ¿QUÉ SON LOS ODS? ==================== -->
+    <section class="section ods-section" id="ods">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Fundamento</span>
+                <h2 class="section-title">¿Qué son los Objetivos de Desarrollo Sostenible?</h2>
+                <p class="section-description">
+                    Los ODS son 17 objetivos globales adoptados por las Naciones Unidas en 2015 como
+                    un llamado universal para poner fin a la pobreza, proteger el planeta y garantizar
+                    que todas las personas gocen de paz y prosperidad para el año 2030.
+                </p>
+            </div>
+            <div class="ods-cards-grid reveal">
+                <div class="ods-card">
+                    <div class="ods-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                    <h3>17 Objetivos</h3>
+                    <p>Interconectados que abarcan desafíos globales críticos.</p>
+                </div>
+                <div class="ods-card">
+                    <div class="ods-card-icon"><i class="fa-solid fa-flag-checkered"></i></div>
+                    <h3>Agenda 2030</h3>
+                    <p>Plan de acción a 15 años con 169 metas específicas.</p>
+                </div>
+                <div class="ods-card">
+                    <div class="ods-card-icon"><i class="fa-solid fa-handshake"></i></div>
+                    <h3>Alianza Global</h3>
+                    <p>193 países comprometidos con el desarrollo sostenible.</p>
+                </div>
+                <div class="ods-card">
+                    <div class="ods-card-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Tecnología Clave</h3>
+                    <p>La innovación tecnológica es el acelerador principal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. TECNOLOGÍAS EMERGENTES ==================== -->
+    <section class="section tecnologias-section" id="tecnologias">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Innovación</span>
+                <h2 class="section-title">Tecnologías Emergentes Transformadoras</h2>
+                <p class="section-description">
+                    Seis tecnologías disruptivas que están redefiniendo la manera en que abordamos
+                    los desafíos ambientales y aceleramos el cumplimiento de los ODS.
+                </p>
+            </div>
+            <div class="tech-grid reveal">
+                <!-- Tarjeta IA -->
+                <div class="tech-card">
+                    <div class="tech-card-inner">
+                        <div class="tech-icon-wrapper"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Inteligencia Artificial</h3>
+                        <p>Modelos predictivos para optimizar recursos, predecir desastres naturales y mejorar la
+                            eficiencia energética mediante machine learning.</p>
+                        <span class="tech-tag">ODS 7, 9, 13</span>
+                    </div>
+                </div>
+                <!-- Tarjeta IoT -->
+                <div class="tech-card">
+                    <div class="tech-card-inner">
+                        <div class="tech-icon-wrapper"><i class="fa-solid fa-wifi"></i></div>
+                        <h3>Internet de las Cosas</h3>
+                        <p>Sensores inteligentes conectados que monitorizan en tiempo real la calidad del aire, agua y
+                            suelo para una gestión ambiental precisa.</p>
+                        <span class="tech-tag">ODS 6, 11, 15</span>
+                    </div>
+                </div>
+                <!-- Tarjeta Big Data -->
+                <div class="tech-card">
+                    <div class="tech-card-inner">
+                        <div class="tech-icon-wrapper"><i class="fa-solid fa-database"></i></div>
+                        <h3>Big Data</h3>
+                        <p>Análisis masivo de datos ambientales para identificar patrones, tendencias y tomar decisiones
+                            informadas sobre políticas de sostenibilidad.</p>
+                        <span class="tech-tag">ODS 12, 13, 17</span>
+                    </div>
+                </div>
+                <!-- Tarjeta Blockchain -->
+                <div class="tech-card">
+                    <div class="tech-card-inner">
+                        <div class="tech-icon-wrapper"><i class="fa-solid fa-link"></i></div>
+                        <h3>Blockchain</h3>
+                        <p>Trazabilidad transparente en cadenas de suministro, certificación de créditos de carbono y
+                            gestión descentralizada de recursos.</p>
+                        <span class="tech-tag">ODS 9, 12, 16</span>
+                    </div>
+                </div>
+                <!-- Tarjeta Robótica -->
+                <div class="tech-card">
+                    <div class="tech-card-inner">
+                        <div class="tech-icon-wrapper"><i class="fa-solid fa-robot"></i></div>
+                        <h3>Robótica</h3>
+                        <p>Robots autónomos para reforestación, limpieza de océanos, agricultura de precisión y gestión
+                            automatizada de residuos.</p>
+                        <span class="tech-tag">ODS 2, 9, 14</span>
+                    </div>
+                </div>
+                <!-- Tarjeta Cloud -->
+                <div class="tech-card">
+                    <div class="tech-card-inner">
+                        <div class="tech-icon-wrapper"><i class="fa-solid fa-cloud"></i></div>
+                        <h3>Computación en la Nube</h3>
+                        <p>Infraestructura escalable y eficiente que reduce el consumo energético de centros de datos y
+                            democratiza el acceso a herramientas.</p>
+                        <span class="tech-tag">ODS 7, 9, 13</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. APLICACIONES AMBIENTALES ==================== -->
+    <section class="section aplicaciones-section" id="aplicaciones">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Impacto Real</span>
+                <h2 class="section-title">Aplicaciones Ambientales Concretas</h2>
+                <p class="section-description">
+                    Casos de uso donde la tecnología ya está generando un impacto positivo medible
+                    en la protección del medio ambiente.
+                </p>
+            </div>
+            <div class="aplicaciones-grid reveal">
+                <div class="aplicacion-item">
+                    <div class="aplicacion-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=600&q=80');">
+                        <div class="aplicacion-overlay"><i class="fa-solid fa-seedling fa-3x"></i></div>
+                    </div>
+                    <div class="aplicacion-info">
+                        <h3>Agricultura Inteligente</h3>
+                        <p>Sensores IoT y drones con IA optimizan el riego y reducen el uso de pesticidas hasta un 40%.
+                        </p>
+                    </div>
+                </div>
+                <div class="aplicacion-item">
+                    <div class="aplicacion-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600&q=80');">
+                        <div class="aplicacion-overlay"><i class="fa-solid fa-recycle fa-3x"></i></div>
+                    </div>
+                    <div class="aplicacion-info">
+                        <h3>Gestión de Residuos</h3>
+                        <p>Big Data y robótica para clasificación automatizada, aumentando tasas de reciclaje al 85%.
+                        </p>
+                    </div>
+                </div>
+                <div class="aplicacion-item">
+                    <div class="aplicacion-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=80');">
+                        <div class="aplicacion-overlay"><i class="fa-solid fa-solar-panel fa-3x"></i></div>
+                    </div>
+                    <div class="aplicacion-info">
+                        <h3>Energías Renovables</h3>
+                        <p>IA predictiva para gestionar redes eléctricas inteligentes con fuentes 100% renovables.</p>
+                    </div>
+                </div>
+                <div class="aplicacion-item">
+                    <div class="aplicacion-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&q=80');">
+                        <div class="aplicacion-overlay"><i class="fa-solid fa-city fa-3x"></i></div>
+                    </div>
+                    <div class="aplicacion-info">
+                        <h3>Ciudades Inteligentes</h3>
+                        <p>Infraestructura conectada que reduce emisiones y mejora la calidad de vida urbana.</p>
+                    </div>
+                </div>
+                <div class="aplicacion-item">
+                    <div class="aplicacion-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=600&q=80');">
+                        <div class="aplicacion-overlay"><i class="fa-solid fa-satellite fa-3x"></i></div>
+                    </div>
+                    <div class="aplicacion-info">
+                        <h3>Monitoreo Ambiental</h3>
+                        <p>Satélites y sensores remotos con IA para detectar deforestación en tiempo real.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. ODS RELACIONADOS ==================== -->
+    <section class="section ods-rel-section" id="ods-relacionados">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Objetivos Clave</span>
+                <h2 class="section-title">ODS Directamente Relacionados</h2>
+                <p class="section-description">
+                    Las tecnologías emergentes impactan de forma directa en estos cinco Objetivos
+                    de Desarrollo Sostenible fundamentales para el medio ambiente.
+                </p>
+            </div>
+            <div class="ods-rel-grid reveal">
+                <!-- ODS 7 -->
+                <div class="ods-rel-card ods-7">
+                    <div class="ods-numero">07</div>
+                    <h3>Energía Asequible y No Contaminante</h3>
+                    <p>La IA y el IoT optimizan la generación y distribución de energías renovables, haciendo la energía
+                        limpia más accesible para todos.</p>
+                    <div class="ods-progress"><span style="width: 72%;"></span></div>
+                    <small>Progreso global: 72%</small>
+                </div>
+                <!-- ODS 9 -->
+                <div class="ods-rel-card ods-9">
+                    <div class="ods-numero">09</div>
+                    <h3>Industria, Innovación e Infraestructura</h3>
+                    <p>Blockchain y robótica impulsan una industria más sostenible con infraestructura resiliente y
+                        cadenas de suministro transparentes.</p>
+                    <div class="ods-progress"><span style="width: 65%;"></span></div>
+                    <small>Progreso global: 65%</small>
+                </div>
+                <!-- ODS 11 -->
+                <div class="ods-rel-card ods-11">
+                    <div class="ods-numero">11</div>
+                    <h3>Ciudades y Comunidades Sostenibles</h3>
+                    <p>IoT y Big Data permiten ciudades inteligentes con transporte eficiente, edificios verdes y
+                        calidad del aire monitorizada.</p>
+                    <div class="ods-progress"><span style="width: 58%;"></span></div>
+                    <small>Progreso global: 58%</small>
+                </div>
+                <!-- ODS 12 -->
+                <div class="ods-rel-card ods-12">
+                    <div class="ods-numero">12</div>
+                    <h3>Producción y Consumo Responsables</h3>
+                    <p>Blockchain garantiza trazabilidad y Big Data optimiza el uso de recursos para reducir la huella
+                        ecológica.</p>
+                    <div class="ods-progress"><span style="width: 48%;"></span></div>
+                    <small>Progreso global: 48%</small>
+                </div>
+                <!-- ODS 13 -->
+                <div class="ods-rel-card ods-13">
+                    <div class="ods-numero">13</div>
+                    <h3>Acción por el Clima</h3>
+                    <p>Modelos de IA predicen eventos climáticos extremos y optimizan estrategias de mitigación y
+                        adaptación al cambio climático.</p>
+                    <div class="ods-progress"><span style="width: 41%;"></span></div>
+                    <small>Progreso global: 41%</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. ESTADÍSTICAS CON CONTADORES ==================== -->
+    <section class="section estadisticas-section" id="estadisticas">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Datos</span>
+                <h2 class="section-title">Estadísticas de Impacto</h2>
+                <p class="section-description">
+                    Cifras que demuestran el poder transformador de la tecnología aplicada al desarrollo sostenible.
+                </p>
+            </div>
+            <div class="stats-grid reveal">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-globe"></i></div>
+                    <div class="stat-number" data-target="193">0</div>
+                    <div class="stat-label">Países Comprometidos con los ODS</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="stat-number" data-target="35">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Aumento en Eficiencia Energética con IA</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-tree"></i></div>
+                    <div class="stat-number" data-target="1200">0</div>
+                    <div class="stat-label">Millones de Árboles Plantados con Drones</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-trash-can"></i></div>
+                    <div class="stat-number" data-target="85">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Tasa de Reciclaje con Robótica</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. LÍNEA DE TIEMPO HACIA 2030 ==================== -->
+    <section class="section timeline-section" id="timeline">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Hoja de Ruta</span>
+                <h2 class="section-title">Línea de Tiempo hacia 2030</h2>
+                <p class="section-description">
+                    Hitos tecnológicos y de sostenibilidad que marcarán el camino hacia el cumplimiento de los ODS.
+                </p>
+            </div>
+            <div class="timeline reveal">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2015</span>
+                        <h3>Adopción de los ODS</h3>
+                        <p>193 países firman la Agenda 2030 en la ONU. Nacen 17 objetivos globales.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2018</span>
+                        <h3>IA para el Clima</h3>
+                        <p>Primeros modelos de machine learning aplicados a predicción climática a gran escala.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2021</span>
+                        <h3>IoT Ambiental Masivo</h3>
+                        <p>Más de 15 mil millones de dispositivos IoT monitorizando el planeta en tiempo real.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2023</span>
+                        <h3>Blockchain Verde</h3>
+                        <p>Implementación de sistemas de trazabilidad para créditos de carbono verificados.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2025</span>
+                        <h3>Robótica de Reforestación</h3>
+                        <p>Drones autónomos capaces de plantar 100,000 árboles por día en zonas deforestadas.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content highlight">
+                        <span class="timeline-year">2026</span>
+                        <h3>🌍 Día Mundial del Medio Ambiente</h3>
+                        <p>Exposición académica: Tecnologías Emergentes para Alcanzar los ODS. IST Alberto Enríquez.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2028</span>
+                        <h3>Ciudades 100% Inteligentes</h3>
+                        <p>50 ciudades piloto operando con infraestructura totalmente conectada y sostenible.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content goal">
+                        <span class="timeline-year">2030</span>
+                        <h3>🏁 Meta ODS</h3>
+                        <p>Cumplimiento de los 17 ODS. Un planeta más justo, próspero y sostenible para todos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. GALERÍA ==================== -->
+    <section class="section galeria-section" id="galeria">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Visual</span>
+                <h2 class="section-title">Galería: Tecnología y Medio Ambiente</h2>
+            </div>
+            <div class="galeria-grid reveal">
+                <div class="galeria-item tall">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80"
+                        alt="Tecnología ambiental" loading="lazy">
+                    <div class="galeria-caption">Innovación Digital</div>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=600&q=80"
+                        alt="Energía solar" loading="lazy">
+                    <div class="galeria-caption">Energía Solar</div>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=600&q=80"
+                        alt="Naturaleza tecnológica" loading="lazy">
+                    <div class="galeria-caption">Naturaleza + Tech</div>
+                </div>
+                <div class="galeria-item wide">
+                    <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?w=800&q=80" alt="Smart city"
+                        loading="lazy">
+                    <div class="galeria-caption">Ciudades del Futuro</div>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=80"
+                        alt="Paneles solares" loading="lazy">
+                    <div class="galeria-caption">Renovables</div>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=600&q=80"
+                        alt="Monitoreo drones" loading="lazy">
+                    <div class="galeria-caption">Drones de Monitoreo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. CONCLUSIÓN ==================== -->
+    <section class="section conclusion-section" id="conclusion">
+        <div class="container reveal">
+            <div class="conclusion-card">
+                <i class="fa-solid fa-quote-left conclusion-quote-icon"></i>
+                <blockquote class="conclusion-text">
+                    La tecnología no es solo una herramienta; es el puente que conecta nuestra ambición
+                    de sostenibilidad con la realidad. Cada línea de código, cada sensor desplegado y
+                    cada algoritmo entrenado nos acerca un paso más a un planeta donde el desarrollo
+                    y la naturaleza coexistan en armonía. <strong>El futuro es ahora, y está en nuestras manos.</strong>
+                </blockquote>
+                <p class="conclusion-author">
+                    — Estudiantes de Cuarto Nivel · Desarrollo de Software · IST Alberto Enríquez
+                </p>
+                <p class="conclusion-date">Día Mundial del Medio Ambiente · 5 de junio de 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 10. FOOTER ==================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4><i class="fa-solid fa-leaf"></i> EcoTec ODS 2026</h4>
+                    <p>Exposición académica del Día Mundial del Medio Ambiente. Tecnologías emergentes al servicio de
+                        los ODS.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Institución</h4>
+                    <p>Instituto Superior Tecnológico<br><strong>Alberto Enríquez</strong></p>
+                </div>
+                <div class="footer-col">
+                    <h4>Carrera</h4>
+                    <p>Desarrollo de Software<br><strong>Cuarto Nivel</strong></p>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="https://www.un.org/sustainabledevelopment/es/" target="_blank" rel="noopener">ONU -
+                                ODS</a></li>
+                        <li><a href="#hero">Inicio</a></li>
+                        <li><a href="#ods">Acerca de ODS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 · IST Alberto Enríquez · Desarrollo de Software · Cuarto Nivel · Todos los derechos
+                    reservados.</p>
+                <p class="footer-tagline">Hecho con 💚 por estudiantes comprometidos con el planeta</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÓN VOLVER ARRIBA ==================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba" title="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="script.js"></script>
+</body>
+
+</html>
